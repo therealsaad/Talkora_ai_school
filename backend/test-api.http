@@ -1,0 +1,23 @@
+### Register Student
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Aarav",
+  "email": "aarav@test.com",
+  "password": "Aarav123",
+  "grade": 5
+}
+### Update avatar
+PATCH http://localhost:5000/api/avatars/me
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTczMGYzYTE3YWQ5YTA2MzdhNjhlN2IiLCJyb2xlIjoic3R1ZGVudCIsImlhdCI6MTc4NTkyNTQzNSwiZXhwIjoxNzg2NTMwMjM1fQ.1b3c5PBBbKlW4y4ZeObCiJGvcFdmJDRlgUCQb9CrNjM
+Content-Type: application/json
+
+{
+  "model": "student_01.vrm",
+  "skin": "tone_02",
+  "hair": "hair_03",
+  "eyes": "eyes_02",
+  "outfit": "school_01",
+  "accessories": ["glasses"]
+}
